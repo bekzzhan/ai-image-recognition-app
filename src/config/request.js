@@ -6,7 +6,7 @@ const client = new OpenAI({
   dangerouslyAllowBrowser: true,
 });
 
-export const request = async (file, tone, length, context) => {
+export const request = async (file, tone, length, context, language) => {
   const base64Image = await fileToBase64(file);
   const response = await client.chat.completions.create({
     model: "gpt-4.1",
@@ -33,6 +33,7 @@ Your task:
   "keywords": ["...", "..."],
   "objects": [
     {
+      "id": "object id"
       "label": "object name",
       "bbox": { "x1": ..., "y1": ..., "x2": ..., "y2": ... }
     }
@@ -52,7 +53,8 @@ All output must be in the language specified in the language field.
             text: JSON.stringify({
               tone,
               length,
-              context
+              context,
+              language
             })
           },
           {

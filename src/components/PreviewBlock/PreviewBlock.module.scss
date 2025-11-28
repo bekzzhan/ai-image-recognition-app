@@ -1,0 +1,128 @@
+.Params {
+  &Section {
+    background: #f9fafb;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    
+    @media (min-width: 768px) {
+      & {
+        border-radius: 16px;
+        padding: 24px;
+        margin-bottom: 24px;
+      }
+    }
+    
+    & h3 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #1f2937;
+      margin-bottom: 16px;
+      
+      @media (min-width: 768px) {
+        & {
+          font-size: 20px;
+          margin-bottom: 20px;
+        }
+      }
+    }
+  }
+  
+  &Grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    
+    @media (min-width: 768px) {
+      & {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+    }
+  }
+}
+
+.Param {
+  &Group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  &Label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 8px;
+  }
+  
+  &Select {
+    padding: 10px 12px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #1f2937;
+    background: #fff;
+    cursor: pointer;
+    transition: all 0.2s;
+    
+    &:hover {
+      border-color: #667eea;
+    }
+    &:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+  }
+  
+  &Textarea {
+    padding: 10px 12px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #1f2937;
+    background: #fff;
+    resize: vertical;
+    min-height: 80px;
+    font-family: system-ui, sans-serif;
+    transition: all 0.2s;
+    
+    &:hover {
+      border-color: #667eea;
+    }
+    &:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+    &::placeholder {
+      color: #9ca3af;
+    }
+  }
+}
+
+.PreviewImage {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  
+  @media (min-width: 768px) {
+    & {
+      margin-bottom: 24px;
+    }
+  }
+}
+
+.PreviewButtonsWrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  
+  @media (min-width: 768px) {
+    & {
+      flex-direction: row;
+    }
+  }
+}
